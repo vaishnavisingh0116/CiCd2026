@@ -1,0 +1,6 @@
+@CiCd_HostAddress = http://localhost:5011
+
+GET {{CiCd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
